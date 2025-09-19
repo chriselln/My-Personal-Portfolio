@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barrio&family=Bitcount+Grid+Double:wght@100..900&family=Bonbon&family=Festive&family=Henny+Penny&family=Jacquard+12&family=Just+Me+Again+Down+Here&family=Ribeye+Marrow&family=Sedgwick+Ave&family=Sixtyfour&family=Tagesschrift&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+  <title>Hobbies</title>
+  <style>
+    body{
+      font-family: Arial, sans-serif;
+      background-image: url(interface/ghosts.png);
+      color: #fff;
+      margin: 0;
+      padding: 0;
+    }
+    section{
+       text-align: center;
+    }
+  </style>
+</head>
+<body>
+<div class="hob">
+    <div class="headerr">
+        <nav>
+            <a href="index.html"><img src="interface/star-flashing-star.gif"></a>
+            <div class="nav-links" id="navLinks">
+              <i class="fa fa-times" onclick="hideMenu()"></i>
+              <ul>
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="#" class="active">WHO</a></li>
+                <li><a href="2hobbies.html">HOBBIES</a></li>
+                <li><a href="3achievements.html">ACHIEVEMENTS</a></li>
+                <li><a href="4education.html">EDUCATION</a></li>
+              </ul>
+            </div>
+            <i class="fa fa-bars" onclick="showMenu()"></i>
+        </nav>
+    </div>
+
+  <div class="label">
+            <h2>In my spare time</h2>
+    </div>
+
+  <!-- Drawing Section -->
+  <section>
+    <div class="subset">
+    <h4>Drawing</h4>
+    <p>I enjoy expressing myself through drawing. From fanart to original characters, my sketches bring ideas to life.</p>
+    </div>
+
+    <h5>Fanart</h5>
+    <p>I draw fanarts for my favourite shows and movies!</p>
+    <div class="image-row">
+        <a href="content-hob/Fanart1.png"><img src="content-hob/Fanart1.png" alt=""></a>
+        <p></p>
+        <a href="content-hob/Fanart2.png"><img src="content-hob/Fanart2.png" alt=""></a>
+        <p></p>
+        <a href="content-hob/Fanart3.png"><img src="content-hob/Fanart3.png" alt=""></a>
+        <p></p>
+        <a href="content-hob/Fanart4.png"><img src="content-hob/Fanart4.png" alt=""></a>
+        <p></p>
+        <a href="content-hob/Fanart5.png"><img src="content-hob/Fanart5.png" alt=""></a>
+        <p></p>
+    </div>
+
+    <h5>Original characters</h5>
+    <p>Original characters that represent my imagination and storytelling.</p>
+    <div class="image-row">
+        <a href="content-hob/Oc1.png"><img src="content-hob/Oc1.png" alt=""></a>
+        <p></p>
+        <a href="content-hob/Oc2.png"><img src="content-hob/Oc2.png" alt=""></a>
+        <p></p>
+        <a href="content-hob/Oc3.png"><img src="content-hob/Oc3.png" alt=""></a>
+        <p></p>
+        <a href="content-hob/Oc4.png"><img src="content-hob/Oc4.png" alt=""></a>
+        <p></p>
+        <a href="content-hob/Oc5.png"><img src="content-hob/Oc5.png" alt=""></a>
+        <p></p>
+    </div>
+
+  <!-- Sewing Section -->
+  <section>
+    <div class="subset">
+        <h4>Sewing</h4>
+    <p>I enjoy crafting with fabric, from plushies, embroideries to wearable creations.</p>
+    </div>
+    
+    <div class="image-row">
+        <a href="content-hob/Sew1.jpg"><img src="content-hob/Sew1.jpg" alt=""></a>
+        <p></p>
+        <a href="content-hob/sew2.jpg"><img src="content-hob/sew2.jpg" alt=""></a>
+        <p></p>
+        <a href="content-gal/sew5.jpg"><img src="content-gal/sew5.jpg" alt=""></a>
+        <p></p>
+    </div>
+  </section>
+
+  <!-- Crochet Section -->
+  <section>
+    <div class="subset">
+        <h4>Crochet</h4>
+    <p>Through crochet, I create cozy and creative pieces, from plushies to wearables.</p>
+    </div>
+
+    <div class="image-row">
+      <a href="content-hob/Croch1.jpg"><img src="content-hob/Croch1.jpg" alt=""></a>
+        <p></p>
+        <a href="content-hob/Croch2.jpg"><img src="content-hob/Croch2.jpg" alt=""></a>
+        <p></p>
+        <a href="content-hob/Croch3.jpg"><img src="content-hob/Croch3.jpg" alt=""></a>
+        <p></p>
+    </div>
+  </section>
+</div>
+
+  <script>
+const navLinks = document.getElementById("navLinks");
+function showMenu() {
+  navLinks.style.right = "0";
+}
+
+function hideMenu() {
+  navLinks.style.right = "-200px";
+}
+</script>
+</body>
+</html>

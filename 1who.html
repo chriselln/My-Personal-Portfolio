@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barrio&family=Bitcount+Grid+Double:wght@100..900&family=Bonbon&family=Festive&family=Henny+Penny&family=Jacquard+12&family=Just+Me+Again+Down+Here&family=Ribeye+Marrow&family=Sedgwick+Ave&family=Sixtyfour&family=Tagesschrift&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+    <title>Basic Information</title>
+<style>
+    body{
+        background-image: url(interface/ghosts.png);
+    }
+</style>
+</head>
+<body>
+
+    <div class="headerr">
+        <nav>
+            <a href="index.html"><img src="interface/star-flashing-star.gif"></a>
+            <div class="nav-links" id="navLinks">
+              <i class="fa fa-times" onclick="hideMenu()"></i>
+              <ul>
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="#" class="active">WHO</a></li>
+                <li><a href="2hobbies.html">HOBBIES</a></li>
+                <li><a href="3achievements.html">ACHIEVEMENTS</a></li>
+                <li><a href="4education.html">EDUCATION</a></li>
+              </ul>
+            </div>
+            <i class="fa fa-bars" onclick="showMenu()"></i>
+        </nav>
+    </div>
+
+    <div class="label">
+            <h2>Who am I?</h2>
+    </div>
+
+    <main class="layout">
+        <div class="left">
+            <div class="mees">
+                <a href="content-me/mee.jpg"><img src="content-me/mee.jpg" alt="2" class="prof"></a>
+                <a href="content-me/mee2.jpg"><img src="content-me/mee2.jpg" alt="2" class="prof"></a>
+                <a href="content-me/mee3.jpg"><img src="content-me/mee3.jpg" alt="2" class="prof"></a>
+            </div>
+
+            <blockquote class="quote">"Do it scared."</blockquote>
+
+            <div class="intro-box">
+                <p>I am a 1st year in Pamantasan ng Lungsod ng Maynila, pursuing a bachelor's degree in
+                     Computer Science. My interest in coding developed in Senior High, 
+                     and ever since then that interest turned into curiosity which led me to taking up 
+                     this course. Ever since I was in elementary school, art has always been my passion; it connects 
+                     to every aspect of life—and now—I want to bridge the gap between art and technology.
+                </p>
+            </div>
+        </div>
+
+        <div class="right">
+            <table class="profile">
+              <tr>
+                <th colspan="2">BASIC PROFILE</th>
+              </tr>
+              <tr>
+                <td>Name</td>
+                <td>Chrisel Laine N. Plero</td>
+              </tr>
+              <tr>
+                <td>Birthday</td>
+                <td>August 28, 2007</td>
+              </tr>
+              <tr>
+                <td>Gender</td>
+                <td>Female</td>
+              </tr>
+              <tr>
+                <td>Age</td>
+                <td>18</td>
+              </tr>
+              <tr>
+                <td rowspan="2">Course/Section</td>
+                <td>BSCS</td>
+              </tr>
+              <tr>
+                <td>1-2</td>
+              </tr>
+            </table>
+
+
+
+            <div class="favs">
+                <div class="fav">
+                    <h6>Media Fandoms</h6>
+                    <ul>
+                        <li>How to Train Your Dragon</li>
+                        <li>Gravity Falls</li>
+                        <li>Pokémon</li>
+                        <li>Steven Universe</li>
+                        <li>My Little Pony</li>
+                        <li>Hazbin Hotel</li>
+                    </ul>
+                </div>
+
+                <div class="fav">
+                    <h6>Favorite Games</h6>
+                    <ul>
+                        <li>Stardew Valley</li>
+                        <li>Rise of Berk</li>
+                        <li>Genshin Impact</li>
+                        <li>Love and Deepspace</li>
+                        <li>Papa’s Freezeria</li>
+                        <li>Minecraft</li>
+                        <li>Pokémon (Series)</li>
+                        <li>Pokémon Quest</li>
+                    </ul>
+                </div>
+
+                <div class="fav">
+                    <h6>Favorite Artists</h6>
+                    <ul>
+                        <li>My Chemical Romance</li>
+                        <li>Pierce The Veil</li>
+                        <li>Panic! At The Disco</li>
+                        <li>Sleeping With Sirens</li>
+                        <li>Avril Lavigne</li>
+                        <li>Chase Atlantic</li>
+                        <li>Katseye</li>
+                        <li>Borns</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </main>
+
+
+
+
+
+
+<script>
+const navLinks = document.getElementById("navLinks");
+function showMenu() {
+  navLinks.style.right = "0";
+}
+
+function hideMenu() {
+  navLinks.style.right = "-200px";
+}
+</script>
+
+</body>
+</html>

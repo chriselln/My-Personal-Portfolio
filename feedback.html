@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Feedback Form</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barrio&family=Bitcount+Grid+Double:wght@100..900&family=Bonbon&family=Festive&family=Henny+Penny&family=Jacquard+12&family=Just+Me+Again+Down+Here&family=Ribeye+Marrow&family=Sedgwick+Ave&family=Sixtyfour&family=Tagesschrift&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+  <title>Share Your Thoughts</title>
+  
+  <style>
+body {
+  font-family: Arial, sans-serif;
+  background-image: url(interface/ghosts.png);
+  display: flex;
+  justify-content: center;
+  padding:200px 20px 50px; /* 👈 top padding = header height */
+  color: azure;
+}
+
+.navi {
+  width: 100%;
+  padding: 10px;
+  box-sizing: border-box;
+}
+    
+  </style>
+</head>
+
+<body>
+  <div class="navi">
+     <nav>
+       <a href="index.html"><img src="interface/star-flashing-star.gif"></a>
+       <div class="navl">
+         <ul>
+           <li><a href="index.html">HOME</a></li>
+         </ul>
+       </div>
+     </nav>
+  </div>
+  
+  <form action="https://formspree.io/f/xandgwwg" method="POST">
+    <h2>Feedback</h2>
+
+    <label for="name">Name</label>
+    <input type="text" id="name" name="name" required><br><br>
+
+    <label for="email">Email</label>
+    <input type="email" id="email" name="email" required><br><br>
+
+    <label for="rating">Rating</label><br>
+    <select id="rating" name="rating" required>
+      <option value="">--Select--</option>
+      <option>Excellent</option>
+      <option>Good</option>
+      <option>Average</option>
+      <option>Poor</option>
+    </select>
+
+    <label for="comments">Comments</label>
+    <textarea id="comments" name="comments" rows="4" required></textarea>
+
+    <button type="submit">Send</button>
+  </form>
+</body>
+</html>

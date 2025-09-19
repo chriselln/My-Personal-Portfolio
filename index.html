@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barrio&family=Bitcount+Grid+Double:wght@100..900&family=Bonbon&family=Festive&family=Henny+Penny&family=Jacquard+12&family=Just+Me+Again+Down+Here&family=Ribeye+Marrow&family=Sedgwick+Ave&family=Sixtyfour&family=Tagesschrift&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+  <title>Digital Identity</title>
+</head>
+
+<body>
+  <section class="home">
+    <nav>
+      <a href="index.html"><img src="interface/star-flashing-star.gif"></a>
+      <div class="nav-links" id="navLinks">
+        <i class="fa fa-times" onclick="hideMenu()"></i>
+        <ul>
+          <li><a href="#" class="active">HOME</a></li>
+          <li class="about-link">
+            <a href="#">ABOUT</a>
+            <div class="sub1">
+              <ul>
+                <li><a href="1who.html">WHO</a></li>
+                <li><a href="2hobbies.html">HOBBIES</a></li>
+                <li><a href="3achievements.html">ACHIEVEMENTS</a></li>
+                <li><a href="4education.html">EDUCATION</a></li>
+              </ul>
+            </div>
+          </li>
+          <li class="gallery-link">
+            <a href="#">GALLERY</a>
+            <div class="sub2">
+              <ul>
+                <li><a href="traditional.html">TRADITIONAL</a></li>
+                <li><a href="digital.html">DIGITAL</a></li>
+                <li><a href="photography.html">PHOTOGRAPHY</a></li>
+              </ul>
+            </div>
+          </li>
+        </ul>
+      </div>
+      <i class="fa fa-bars" onclick="showMenu()"></i>
+    </nav>
+
+    <div class="welcome">
+      <h1>Are you lost?</h1>
+      <p>No. You're right where you should be.</p>
+
+      <a href="resume.html" class="r">Resume</a>
+      <a href="contacts.html" class="c">Contacts</a>
+      <a href="feedback.html" class="f">Feedback</a>
+    </div>
+  </section>
+
+<!----- overview ------>
+<section class="know">
+  <h1>Know Me?</h1>
+  <p>An overview for the website's content.</p>
+
+  <div class="row">
+    <div class="overview">
+        <h3>ABOUT</h3>
+      <p>Know more about me through this section, which consists of my background, passions and interests, and the journey that made me who I am today.</p>
+    <div class="list">
+          <h5>WHO</h5>
+      <p>A brief introduction for who I am, my personality, a basic profile, and pictures of me.</p>
+          <h5>SKILLS</h5>
+      <p>Consists of my interests and capabilities.</p>
+          <h5>ACHIEVEMENTS</h5>
+      <p>A collection of my achievements throughout the years.</p>
+          <h5>EDUCATION</h5>
+      <p>Timeline of my educational background starting from elementary till Senior High School.</p>
+    </div>
+  </div>
+
+  <div class="overview">
+        <h3>GALLERY</h3>
+      <p>Art is a big part of my life— come take a look at the curated selection of digital and traditional art, as well as personal captures of real life through a lens.</p>
+    <div class="list">
+          <h5>TRADITIONAL</h5>
+      <p>Art on all kinds of physical surfaces. Ranging from murals, to canvases, to illustration boards, papers, and more.</p>
+          <h5>DIGITAL</h5>
+      <p>Art on all kinds of physical surfaces. Ranging from murals, to canvases, to illustration boards, papers, and more.</p>
+          <h5>PHOTOGRAPHY</h5>
+      <p>Beauty captured through a lens—a collection of real life encounters worth the keepsake.</p>
+    </div>
+  </div>
+
+  <div class="overview">
+        <h3>OTHERS</h3>
+    <div class="list">
+          <h5>RESUME</h5>
+      <p>Curious about my professional experience or qualifications? Download my resume here and get a closer look at my background.</p>
+          <h5>CONTACTS</h5>
+      <p>Get connected with me through here!</p>
+          <h5>FEEDBACK</h5>
+      <p>Your thoughts matter! Share your feedback, suggestions, or kind words here—I’d love to hear them.</p>
+    </div>
+  </div>
+
+  </div>
+</section>
+
+<!----- footer ------>
+<section class="footer">
+  <h6>Purpose</h6>
+  <p>Get to now me more through this website. This my digital identity, my portfolio.</p>
+  <div class="icons">
+    <a href="https://www.facebook.com/chrisel.laine.plero/" target="_blank"><i class="fa fa-facebook"></i></a>
+    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=chriselln.plero@gmail.com target="_blank"><i class="fa fa-envelope"></i></a>
+    <a href="https://www.instagram.com/shuyayizhu/?igsh=eHhiOHRnenpjaTdr&fbclid=IwY2xjawMvludleHRuA2FlbQIxMABicmlkETBlT25CUm5iTk1ZVFFneVFKAR4x4y_0r-BkVZ1Qi97GnnKP5VZUz6Ffvsvmzb5ADjHQUKlYq_Vj5C2j6-ajCw_aem_OpVaPBEeDvchnIv8rv5SLA/" target="_blank"><i class="fa fa-instagram"></i></a>
+  </div>
+  <p>Made with <i class="fa fa-heart-o"></i> by Chrisel Laine N. Plero.</p>
+</section>
+
+<!-----Js for toggle menu----->
+
+<script>
+const navLinks = document.getElementById("navLinks");
+const aboutLink = document.querySelector(".about-link > a"); 
+const aboutLi = document.querySelector(".about-link");
+const galleryLink = document.querySelector(".gallery-link > a"); 
+const galleryLi = document.querySelector(".gallery-link");
+
+function showMenu() {
+  navLinks.style.right = "0";
+}
+
+function hideMenu() {
+  navLinks.style.right = "-200px";
+}
+
+// Toggle ABOUT submenu on mobile
+aboutLink.addEventListener("click", function (e) {
+  if (window.innerWidth <= 700) {
+    e.preventDefault();
+    // Close gallery if open
+    galleryLi.classList.remove("show-sub-gallery");
+    aboutLi.classList.toggle("show-sub");
+  }
+});
+
+// Toggle GALLERY submenu on mobile
+galleryLink.addEventListener("click", function (e) {
+  if (window.innerWidth <= 700) {
+    e.preventDefault();
+    // Close about if open
+    aboutLi.classList.remove("show-sub");
+    galleryLi.classList.toggle("show-sub-gallery");
+  }
+});
+
+// Close menu when clicking a submenu link (ABOUT or GALLERY)
+document.querySelectorAll(".sub1 ul li a, .sub2 ul li a").forEach(link => {
+  link.addEventListener("click", () => {
+    if (window.innerWidth <= 700) hideMenu();
+  });
+});
+</script>
+
+
+</body>
+</html>

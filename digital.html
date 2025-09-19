@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barrio&family=Bitcount+Grid+Double:wght@100..900&family=Bonbon&family=Festive&family=Henny+Penny&family=Jacquard+12&family=Just+Me+Again+Down+Here&family=Ribeye+Marrow&family=Sedgwick+Ave&family=Sixtyfour&family=Tagesschrift&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/magnific-popup.js/1.1.0/magnific-popup.min.css">
+
+    <title>Digital</title>
+
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            text-transform: capitalize;
+            transition: all .2s cubic-bezier(.34, 1.12, .68, 1.31);
+        }
+
+        body{
+            background-image: url(interface/ghosts.png);
+        }
+
+
+    </style>
+</head>
+<body>
+
+    <div class="headerr">
+        <nav>
+            <a href="index.html"><img src="interface/star-flashing-star.gif"></a>
+            <div class="nav-links" id="navLinks">
+              <i class="fa fa-times" onclick="hideMenu()"></i>
+              <ul>
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="traditional.html">TRADITIONAL</a></li>
+                <li><a href="digital.html">DIGITAL</a></li>
+                <li><a href="photography.html">PHOTOGRAPHY</a></li>
+              </ul>
+            </div>
+            <i class="fa fa-bars" onclick="showMenu()"></i>
+        </nav>
+    </div>
+
+
+    <div class="gal">
+
+
+        <ul class="trad-controls">
+            <li class="btns active" data-filter="all">All</li>
+            <li class="btns" data-filter="ib">ibis Paint</li>
+            <li class="btns" data-filter="canva">Canva</li>
+        </ul>
+
+    <div class="image-container">
+        <a href="content-digi/canva1.png" class="image canva all">
+            <img src="content-digi/canva1.png" alt="1">
+        </a>
+
+        <a href="content-digi/canva2.png" class="image canva all">
+            <img src="content-digi/canva2.png" alt="1">
+        </a>
+
+        <a href="content-digi/canva3.png" class="image canva all">
+            <img src="content-digi/canva3.png" alt="1">
+        </a>
+
+        <a href="content-digi/canva4.png" class="image canva all">
+            <img src="content-digi/canva4.png" alt="1">
+        </a>
+
+        <a href="content-digi/ib1.png" class="image ib all">
+            <img src="content-digi/ib1.png" alt="1">
+        </a>
+
+        <a href="content-digi/ib2.png" class="image ib all">
+            <img src="content-digi/ib2.png" alt="1">
+        </a>
+
+        <a href="content-digi/ib3.png" class="image ib all">
+            <img src="content-digi/ib3.png" alt="1">
+        </a>
+
+        <a href="content-digi/ib4.png" class="image ib all">
+            <img src="content-digi/ib4.png" alt="1">
+        </a>
+
+        <a href="content-digi/ib5.png" class="image ib all">
+            <img src="content-digi/ib5.png" alt="1">
+        </a>
+
+        <a href="content-digi/ib6.png" class="image ib all">
+            <img src="content-digi/ib6.png" alt="1">
+        </a>
+
+        <a href="content-digi/ib7.png" class="image ib all">
+            <img src="content-digi/ib7.png" alt="1">
+        </a>
+
+        <a href="content-digi/ib8.png" class="image ib all">
+            <img src="content-digi/ib8.png" alt="1">
+        </a>
+
+        <a href="content-digi/ib9.png" class="image ib all">
+            <img src="content-digi/ib9.png" alt="1">
+        </a>
+
+        <a href="content-digi/ib10.png" class="image ib all">
+            <img src="content-digi/ib10.png" alt="1">
+        </a>
+
+        <a href="content-digi/ib11.png" class="image ib all">
+            <img src="content-digi/ib11.png" alt="1">
+        </a>
+
+        <a href="content-digi/ib12.png" class="image ib all">
+            <img src="content-digi/ib12.png" alt="1">
+        </a>
+
+        <a href="content-digi/ib13.png" class="image ib all">
+            <img src="content-digi/ib13.png" alt="1">
+        </a>
+
+        <a href="content-digi/ib14.png" class="image ib all">
+            <img src="content-digi/ib14.png" alt="1">
+        </a>    
+    </div>
+
+    </div>
+
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/magnific-popup.js/1.1.0/jquery.magnific-popup.min.js"></script>
+<script>
+  $(document).ready(function(){
+    $('.btns').click(function(){
+        $('.btns').removeClass('active');
+        $(this).addClass('active');
+
+        var filter = $(this).attr('data-filter');
+
+        if(filter == 'all'){
+            $('.image').show(400);
+        }else{
+            $('.image').not('.'+filter).hide(200);
+            $('.image').filter('.'+filter).show(200);
+        }
+    });
+
+    $('.gal').magnificPopup({
+        delegate: 'a',
+        type: 'image',
+        gallery: {
+            enabled:true
+        }
+    });
+  });
+</script>
+
+<script>
+const navLinks = document.getElementById("navLinks");
+function showMenu() {
+  navLinks.style.right = "0";
+}
+
+function hideMenu() {
+  navLinks.style.right = "-200px";
+}
+</script>
+
+</body>
+</html>
